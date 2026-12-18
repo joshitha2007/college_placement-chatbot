@@ -2,6 +2,7 @@
 
 A hybrid chatbot that answers college placement queries instantly from a local dataset, and uses Gemini AI for general questions.
 
+**Live Demo:** https://college-placement-chatbot.streamlit.app/
 ## Features
 - Instant answers for eligibility, companies, packages, and placement process using TF-IDF matching
 - Gemini Flash Lite API fallback for general career and interview questions
@@ -22,4 +23,4 @@ A hybrid chatbot that answers college placement queries instantly from a local d
 
 
 
-**Live Demo:** https://college-placement-chatbot.streamlit.app/   
+
