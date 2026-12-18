@@ -19,3 +19,7 @@ A hybrid chatbot that answers college placement queries instantly from a local d
 2. Install dependencies: `pip install -r requirements.txt`
 3. Create a `.env` file and add your key: `GEMINI_API_KEY=your_key_here`
 4. Run: `streamlit run app.py`
+
+
+
+**Live Demo:** https://college-placement-chatbot.streamlit.app/   
